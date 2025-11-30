@@ -1,0 +1,35 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- 金砖顶面 (梯形) -->
+    <path d="M55 60 L145 60 L165 90 L35 90 Z" fill="url(#paint_top_brick)" stroke="#B45309" stroke-width="3" stroke-linejoin="round"/>
+
+    <!-- 金砖正面 (梯形) -->
+    <path d="M35 90 L165 90 L180 150 L20 150 Z" fill="url(#paint_front_brick)" stroke="#B45309" stroke-width="3" stroke-linejoin="round"/>
+
+    <!-- 刻字 999 (简化线条模拟) -->
+    <!-- 第一个9 -->
+    <circle cx="80" cy="115" r="8" stroke="#92400E" stroke-width="3"/>
+    <path d="M88 115 V128" stroke="#92400E" stroke-width="3" stroke-linecap="round"/>
+    <!-- 第二个9 -->
+    <circle cx="100" cy="115" r="8" stroke="#92400E" stroke-width="3"/>
+    <path d="M108 115 V128" stroke="#92400E" stroke-width="3" stroke-linecap="round"/>
+    <!-- 第三个9 -->
+    <circle cx="120" cy="115" r="8" stroke="#92400E" stroke-width="3"/>
+    <path d="M128 115 V128" stroke="#92400E" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- 侧边高光装饰 -->
+    <path d="M35 90 L20 150" stroke="#B45309" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M165 90 L180 150" stroke="#B45309" stroke-width="3" stroke-linejoin="round"/>
+
+    <defs>
+        <!-- 顶面渐变：亮金 -->
+        <linearGradient id="paint_top_brick" x1="100" y1="60" x2="100" y2="90" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#FDE68A"/>
+            <stop offset="1" stop-color="#F59E0B"/>
+        </linearGradient>
+        <!-- 正面渐变：深金 -->
+        <linearGradient id="paint_front_brick" x1="100" y1="90" x2="100" y2="150" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#F59E0B"/>
+            <stop offset="1" stop-color="#D97706"/>
+        </linearGradient>
+    </defs>
+</svg>

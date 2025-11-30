@@ -1,0 +1,56 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "storeFile": "/Users/intfre/Desktop/HuaweiDevKey/2/key.p12",
+          "storePassword": "00000018B86CB9CFB2EF7E5D205A080532AC0E74ABD753581AED1A27DE73CF88CB6FE6E6F82B2D6E",
+          "keyAlias": "release",
+          "keyPassword": "000000187C763B95B2821DDFBE5FE49D183D3B9AC4484F503CD7C46E93FFCA915ECAF594FBC549B5",
+          "signAlg": "SHA256withECDSA",
+          "profile": "/Users/intfre/Desktop/HuaweiDevKey/2/DailyWage2Release.p7b",
+          "certpath": "/Users/intfre/Desktop/HuaweiDevKey/2/证书证书2_2025.11.cer"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "6.0.1(21)",
+        "compatibleSdkVersion": "6.0.1(21)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}
